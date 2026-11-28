@@ -46,4 +46,4 @@ La API respondió de forma rápida y estable durante los `60.8s` totales de ejec
 * **Estudiante:** Hugo Sdarllin García Pérez
 * **Matrícula:** 100492061
 * **Carrera:** Licenciatura en Informática — UASD
-* **Correo:** hugog4061@gmail.com
+* **Correo:** 100492061@est.uasd.edu.do
